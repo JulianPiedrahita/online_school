@@ -1,0 +1,6 @@
+import React from 'react';
+import { Input as AntInput, InputProps } from 'antd';
+
+const Input: React.FC<InputProps> = (props) => <AntInput {...props} />;
+
+export default Input;
